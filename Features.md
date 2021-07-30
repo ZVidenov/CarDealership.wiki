@@ -2,17 +2,21 @@ There are two type of accounts - you to be the **admin** (_he is only one_) or a
 
 The Admin has the following features:
 
-1. Check stock of a specific car
-2. Add Car
-3. List Car Features
-4. List Brand Models
-5. List Employees and their Earnings
+1. **Check stock** - search for a car to check how many are available for sale
+2. **Add Car** -add a new car in stock
+3. **List Car Features** - shows all features of an available car. 
+4. **List Brand Models** - shows all the models of one brand
+5. **List Employees** - shows all the employees earnings
 
-The ordinary user has the followoing features:
+<ins>The ordinary user</ins> cannot **add **a car, but he can **sell** one from the available.
+The other options are almost the same:
 
 1. Check stock of a specific car
 2. List Car Features
 3. List Brand Models
 4. List Model Cars
 5. Sell Car
-6. Exit
+
+***
+
+For more information about the project visit [Home page](https://github.com/ZVidenov/CarDealership/wiki)
