@@ -6,6 +6,3 @@ For the instalation of the application, please go first to the README fail - [**
 And here are also the [**documentation**](https://github.com/ZVidenov/CarDealership/blob/master/Car%20Dealership.docx) and the [**presentation**](https://github.com/ZVidenov/CarDealership/blob/master/Car-Dealership.pptx) for your convenience! :)
 
 Go to the page Features for more information of the functionalities of the application.
-
-<br>
-We hope you enjoy our project! Follow us for updates!
